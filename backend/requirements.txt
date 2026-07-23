@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+ultralytics
+opencv-python
+deep-sort-realtime
+python-multipart
